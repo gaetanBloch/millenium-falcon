@@ -44,7 +44,7 @@
 
     <jupiter.junit.version>5.9.1</jupiter.junit.version>
     <mockito.junit.version>4.8.1</mockito.junit.version>
-    <assertj.version>3.23.1</assertj.version>
+    <assertj.version>3.27.7</assertj.version>
     <surefire-plugin.version>3.0.0-M7</surefire-plugin.version>
   </properties>
 
